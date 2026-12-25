@@ -1,6 +1,6 @@
 {
   "name": "@geoicons/angular",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "803 geographic map SVG icons (259 countries & territories + 167 world areas + 377 subdivisions) as tree-shakable Angular standalone components — control weight and fill, dual-licensed GPLv3 + Commercial.",
   "license": "GPL-3.0-only",
   "author": "GeoIcons (https://geoicons.io)",
@@ -63,7 +63,7 @@
     "rxjs": ">=7.0.0"
   },
   "dependencies": {
-    "@geoicons/core": "^1.5.0",
+    "@geoicons/core": "^1.5.1",
     "tslib": "^2.9.1"
   },
   "scripts": {
