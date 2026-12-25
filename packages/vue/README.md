@@ -5,7 +5,7 @@
 [![tree-shakable](https://img.shields.io/badge/tree--shakable-yes-brightgreen.svg)](#tree-shaking)
 [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?logo=github)](https://github.com/getgeoicons/geoicons)
 
-**802 geographic map icons as tree-shakable Vue 3 components** - 258 countries + 167 areas (continents, regions, blocs, landforms) + 377 subdivisions (states, provinces, parishes). Fully customizable stroke width and color via props; icons inherit `currentColor` by default, so they adapt to your text color out of the box.
+**803 geographic map icons as tree-shakable Vue 3 components** - 259 countries + 167 areas (continents, regions, blocs, landforms) + 377 subdivisions (states, provinces, parishes). Fully customizable stroke width and color via props; icons inherit `currentColor` by default, so they adapt to your text color out of the box.
 
 > ⚖️ **Dual-licensed: GPLv3 _or_ Commercial.**
 > Free to use in open-source projects under **GPL-3.0-only** (your project must also be GPL).

@@ -2,9 +2,9 @@
 
 # GeoIcons
 
-**802 tree-shakable geographic map icons - countries, territories, world regions, and the states & provinces of North America, Central America and the Caribbean - for React, Vue, Angular, and vanilla JS.**
+**803 tree-shakable geographic map icons - countries, territories, world regions, and the states & provinces of North America, Central America and the Caribbean - for React, Vue, Angular, and vanilla JS.**
 
-[geoicons.io](https://geoicons.io) · [Browse 802 icons](https://geoicons.io/icons/countries) · [Docs](https://geoicons.io/docs) · [Pricing](https://geoicons.io/pricing)
+[geoicons.io](https://geoicons.io) · [Browse 803 icons](https://geoicons.io/icons/countries) · [Docs](https://geoicons.io/docs) · [Pricing](https://geoicons.io/pricing)
 
 [![npm version](https://img.shields.io/npm/v/@geoicons/react.svg)](https://www.npmjs.com/package/@geoicons/react)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](./LICENSE)
@@ -60,7 +60,7 @@ Each framework is a separate, independently versioned package. Install only what
 
 ## Why GeoIcons
 
-- **802 geographic icons** - **258** countries & territories, **167** continents, sub-regions, blocs, peninsulas, deserts & seas, plus **377** states, provinces & parishes across 23 North American countries.
+- **803 geographic icons** - **259** countries & territories, **167** continents, sub-regions, blocs, peninsulas, deserts & seas, plus **377** states, provinces & parishes across 23 North American countries.
 - **Tree-shakable by default** - every icon is its own named export (`"sideEffects": false`). Importing `UnitedStates` or `UsTexas` bundles only that shape.
 - **Consistent 24×24 outline grid** - customize `size`, `strokeWidth`, and `stroke`/`fill` via standard props or Tailwind/CSS `currentColor`.
 - **Accessible by default** - decorative (`aria-hidden`) unless you pass an `aria-label`, which switches to `role="img"` + `<title>`.

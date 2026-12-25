@@ -208,6 +208,8 @@ export { Hr as Croatia } from './Hr';
 export { Hr } from './Hr';
 export { Ht as Haiti } from './Ht';
 export { Ht } from './Ht';
+export { HtSimplified as HaitiSimplified } from './HtSimplified';
+export { HtSimplified } from './HtSimplified';
 export { Hu as Hungary } from './Hu';
 export { Hu } from './Hu';
 export { Id as Indonesia } from './Id';

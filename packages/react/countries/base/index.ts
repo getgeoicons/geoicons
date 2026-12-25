@@ -208,6 +208,8 @@ export { Hr as Croatia } from './Hr.js';
 export { Hr } from './Hr.js';
 export { Ht as Haiti } from './Ht.js';
 export { Ht } from './Ht.js';
+export { HtSimplified as HaitiSimplified } from './HtSimplified.js';
+export { HtSimplified } from './HtSimplified.js';
 export { Hu as Hungary } from './Hu.js';
 export { Hu } from './Hu.js';
 export { Id as Indonesia } from './Id.js';
