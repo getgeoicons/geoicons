@@ -148,7 +148,7 @@ Attribution is not required. If you choose to credit GeoIcons, the preferred for
 
 - Payments are processed by **Polar**, acting as **Merchant of Record (MoR)**.
   Polar collects and remits applicable sales tax/VAT and issues the receipt
-  of record. Earlier purchases were processed by Lemon Squeezy on the same basis.
+  of record.
 - Annual billing options are recurring charges managed by Polar; the
   Licensee may cancel renewal at any time, which stops future charges without
   revoking versions already obtained (see §6).
