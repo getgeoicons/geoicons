@@ -48,7 +48,7 @@ This agreement becomes effective on the date the Licensee purchases a tier (the
 "Effective Date"). By purchasing a tier, installing the Software under a commercial
 License Key, or otherwise using the Software outside the GPLv3 terms, the Licensee
 accepts and agrees to be bound by this agreement. The purchase receipt issued by
-Lemon Squeezy (the Merchant of Record, see §9) and the associated License Key
+Polar (the Merchant of Record, see §9) and the associated License Key
 together identify the Licensee and the purchased Tier.
 
 ---
@@ -146,10 +146,10 @@ Attribution is not required. If you choose to credit GeoIcons, the preferred for
 
 ## 9. Payment & Taxes
 
-- Payments are processed by **Lemon Squeezy**, acting as **Merchant of Record (MoR)**.
-  Lemon Squeezy collects and remits applicable sales tax/VAT and issues the receipt
-  of record.
-- Annual billing options are recurring charges managed by Lemon Squeezy; the
+- Payments are processed by **Polar**, acting as **Merchant of Record (MoR)**.
+  Polar collects and remits applicable sales tax/VAT and issues the receipt
+  of record. Earlier purchases were processed by Lemon Squeezy on the same basis.
+- Annual billing options are recurring charges managed by Polar; the
   Licensee may cancel renewal at any time, which stops future charges without
   revoking versions already obtained (see §6).
 
@@ -209,8 +209,8 @@ retroactively revoke the permanent rights already granted for a completed purcha
 
 ## 15. Entire Agreement
 
-This document, together with the purchase receipt issued by Lemon Squeezy
-(Merchant of Record), constitutes the entire agreement between the parties
+This document, together with the purchase receipt issued by the
+Merchant of Record (§9), constitutes the entire agreement between the parties
 regarding the subject matter herein and supersedes all prior communications.
 
 ---
